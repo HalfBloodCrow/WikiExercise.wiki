@@ -1,6 +1,6 @@
 # **Welcome to the WikiExercise wiki!**
 
-An exercise made for class
+## An exercise made for class, only random things to test this out
 
 For going to the first link, click the image bellow:
 
