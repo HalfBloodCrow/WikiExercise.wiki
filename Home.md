@@ -4,7 +4,7 @@ An exercise made for class
 
 For going to the first link, click the image bellow:
 
-![https://www.worldipreview.com/media/image/leone-v-shutterstock-com.jpg](https://www.worldipreview.com/media/image/leone-v-shutterstock-com.jpg) 
+![Link 1](https://www.worldipreview.com/media/image/leone-v-shutterstock-com.jpg) 
 
 
 If you want to go to the second one, click this image instead:
